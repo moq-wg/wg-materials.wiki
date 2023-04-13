@@ -4,5 +4,5 @@ Topics:
 
 * Track Naming 
   * Subscribe to Track Names
-  * Pub to Track Names 
+  * Publish to Track Names 
 
