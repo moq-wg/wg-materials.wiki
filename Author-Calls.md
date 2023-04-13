@@ -1,4 +1,4 @@
-# April 14, 2023 - Author Call 
+# April 14, 2023
 
 Topics:
 
