@@ -1,3 +1,10 @@
+# April 21, 2023
+
+Topics:
+
+* Draft-05 Deadline and Goals (Alan/Ted)
+* Interim Planning Input (Alan/Ted)
+
 # April 14, 2023
 
 Topics:
