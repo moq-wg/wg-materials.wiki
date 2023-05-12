@@ -4,6 +4,7 @@ Topics:
 
 * Finalize how to merge Announce - Should we expand to support prefix based approach.(Proposal #154)
 * Relays, relays, relays (#125, #126)
+* Plan to get -05 ready
 
 # May 5, 2023
 
