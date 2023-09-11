@@ -1,3 +1,4 @@
+Thanks to Ian Swett for putting together the information.
 
 The event will be held on the 16th floor of 325 Main St, Cambridge, MA 02142.
 
