@@ -1,4 +1,10 @@
-The event will be held on the 16th floor of 325 Main St, Cambridge, MA 02142
+
+The event will be held on the 16th floor of 325 Main St, Cambridge, MA 02142.
+
+# Important Dates
+
+- Hackathon : Oct 3 2023
+- Interim   : Oct 4 and Oct 5 2023
 
 # Travel
 Flying into Logan (BOS) is the obvious option for most people.  For those in New York or closer, taking the Acela can make sense, but it’s not likely to be faster.
