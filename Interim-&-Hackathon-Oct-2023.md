@@ -1,3 +1,7 @@
+![Screenshot from 2023-09-12 18-38-42](https://github.com/moq-wg/wg-materials/assets/8259689/7b9e3163-750b-441d-a38e-ea33537f6b41)
+
+*(image and branding courtesy of Lucas Pardue)*
+
 Thanks to Ian Swett for putting together the information.
 
 The event will be held on the 16th floor of 325 Main St, Cambridge, MA 02142.
