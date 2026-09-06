@@ -1,1 +1,1 @@
-1. Martin Duke (Google)
+1. Martin Duke (Google) Mon Tue Wed Thu
