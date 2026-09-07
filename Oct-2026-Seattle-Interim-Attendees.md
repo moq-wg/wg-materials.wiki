@@ -2,3 +2,4 @@
 2. Ali C. Begen (OzU) Mon Tue Wed Thu
 3. Alan Frindell (Meta) Mon Tue Wed Thu
 4. Zafer Gurel (OzU) Mon Tue Wed Thu
+5. Yu You (Nokia) Mon Tue Wed Thu
