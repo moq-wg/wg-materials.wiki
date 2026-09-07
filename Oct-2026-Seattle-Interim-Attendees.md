@@ -1,3 +1,4 @@
 1. Martin Duke (Google) Mon Tue Wed Thu
 2. Ali C. Begen (OzU) Mon Tue Wed Thu
 3. Alan Frindell (Meta) Mon Tue Wed Thu
+4. Zafer Gurel (OzU) Mon Tue Wed Thu
