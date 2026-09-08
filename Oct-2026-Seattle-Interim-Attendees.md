@@ -6,3 +6,4 @@
 6. Cullen Jennings (Cisco) Not sure which days yet
 7. Michal Hosna (CDN77) Mon Tue Wed Thu
 8. Suhas Nandakumar (Cisco) Mon, Tue, Wed, Thu
+9. Will Law (Akamai), Wed, Thu
