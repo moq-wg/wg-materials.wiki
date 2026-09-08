@@ -9,3 +9,4 @@
 9. Will Law (Akamai), Wed, Thu
 10. Victor Vasiliev (Google), Mon-Thu
 11. Mike English (Cloudflare) Mon Tue Wed Thu
+12. Jacob Curtis (Cloudflare) Mon Tue Wed Thu
