@@ -4,3 +4,4 @@
 4. Zafer Gurel (OzU) Mon Tue Wed Thu
 5. Yu You (Nokia) Mon Tue Wed Thu
 6. Cullen Jennings (Cisco) Not sure which days yet
+7. Michal Hosna (CDN77) Mon Tue Wed Thu
