@@ -1,3 +1,5 @@
+Please add your information no later than 26 September.
+
 1. Martin Duke (Google) Mon Tue Wed Thu
 2. Ali C. Begen (OzU) Mon Tue Wed Thu
 3. Alan Frindell (Meta) Mon Tue Wed Thu
@@ -10,3 +12,13 @@
 10. Victor Vasiliev (Google), Mon-Thu
 11. Mike English (Cloudflare) Mon Tue Wed Thu
 12. Jacob Curtis (Cloudflare) Mon Tue Wed Thu
+
+## Logistics
+
+The location is at 801 5th Ave, Seattle. This is right in the downtown core and there are essentially infinite hotel options within easy walking distance.
+
+Meetings will be on the 48th floor, but you can check in at reception in the lobby. Details TBD.
+
+Transportation: Link Light Rail runs from the airport to Pioneer Square Station (3 blocks from the building) for $3 and takes 35 minutes. You can tap the card reader with a payment card directly, or buy a ticket from the machine at the station.
+
+A cab will cost around $50 and time depends on traffic. If you are bringing your car, parking during business hours is extremely expensive.
