@@ -13,6 +13,7 @@ Please add your information no later than 26 September.
 11. Mike English (Cloudflare) Mon Tue Wed Thu
 12. Jacob Curtis (Cloudflare) Mon Tue Wed Thu
 13. Tongyu Dai (Disney) Mon Tue Wed Thu
+14. Steven Riedl (Paramount) Mon, Tue, Wed, Thu
 
 ## Logistics
 
