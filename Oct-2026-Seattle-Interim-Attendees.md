@@ -17,6 +17,7 @@ Please add your information no later than 26 September.
 15. Cameron Elliott (Independent) Mon Tue Wed Thu
 16. Christian Huitema (Private Octopus Inc), not sure which days yet
 17. Mo Zanaty (Cisco) Tue Wed Thu
+18. Manu Gupta (Oracle) Mon, Tue, Wed, Thu
 
 ## Logistics
 
