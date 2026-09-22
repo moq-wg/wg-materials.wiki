@@ -19,6 +19,7 @@ Please add your information no later than 26 September.
 17. Mo Zanaty (Cisco) Tue Wed Thu
 18. Manu Gupta (Oracle) Mon, Tue, Wed, Thu
 19. Ian Swett (Google) Tue, Wed, Thu
+20. Jordi Cenzano (Meta) Mon? Tue Wed Thu
 
 ## Logistics
 
