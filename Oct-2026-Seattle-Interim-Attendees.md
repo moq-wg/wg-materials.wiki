@@ -20,6 +20,7 @@ Please add your information no later than 26 September.
 18. Manu Gupta (Oracle) Mon, Tue, Wed, Thu
 19. Ian Swett (Google) Tue, Wed, Thu
 20. Jordi Cenzano (Meta) Mon? Tue Wed Thu
+21. Yi Shen (Meta) Mon Tue Wed Thu
 
 ## Logistics
 
