@@ -22,6 +22,7 @@ Please add your information no later than 26 September.
 20. Jordi Cenzano (Meta) Mon? Tue Wed Thu
 21. Yi Shen (Meta) Mon Tue Wed Thu
 22. Sandarsh Srivastava (Meta) Mon Tues
+23. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
 
 ## Logistics
 
