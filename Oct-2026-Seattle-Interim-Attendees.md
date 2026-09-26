@@ -14,7 +14,7 @@ Please add your information no later than 26 September.
 12. Jacob Curtis (Cloudflare) Mon Tue Wed Thu
 13. Tongyu Dai (Disney) Mon Tue Wed Thu
 14. Steven Riedl (Paramount) Mon, Tue, Wed, Thu
-15. Cameron Elliott (MoqAnalyzer) Mon Tue Wed Thu
+15. Cameron Elliott (moqanalyzer.com) Mon Tue Wed Thu
 16. Christian Huitema (Private Octopus Inc), not sure which days yet
 17. Mo Zanaty (Cisco) Tue Wed Thu
 18. Manu Gupta (Oracle) Mon, Tue, Wed, Thu
