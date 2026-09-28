@@ -25,6 +25,7 @@ Please add your information no later than 26 September.
 23. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
 24. Jed Hoffmann (Oracle) Mon, Tue, Wed, Thu
 25. Giovanni Marzot (Oracle) Mon, Tue, Wed, Thu
+26. Leonid Alexeyev (AT&T) Mon?, Wed, Thu
 
 ## Logistics
 
