@@ -26,6 +26,7 @@ Please add your information no later than 26 September.
 24. Jed Hoffmann (Oracle) Mon, Tue, Wed, Thu
 25. Giovanni Marzot (Oracle) Mon, Tue, Wed, Thu
 26. Leonid Alexeyev (AT&T) Mon?, Wed, Thu
+27. Tim Evens (Cisco) Mon - Fri
 
 ## Logistics
 
