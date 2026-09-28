@@ -23,12 +23,14 @@ Please add your information no later than 26 September.
 21. Yi Shen (Meta) Mon Tue Wed Thu
 22. Sandarsh Srivastava (Meta) Mon Tues
 23. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
+
 -- submission deadline: checking there is room capacity
 24. Jed Hoffmann (Oracle) Mon, Tue, Wed, Thu
 25. Giovanni Marzot (Oracle) Mon, Tue, Wed, Thu
 26. Leonid Alexeyev (AT&T) Mon?, Wed, Thu
 27. Tim Evens (Cisco) Mon - Fri
 28. Kevin McCaw (Oracle) Mon, Tue, Wed, Thu
+
 -- This is closed. Please email the chairs if you want to be added.
 
 ## Logistics
