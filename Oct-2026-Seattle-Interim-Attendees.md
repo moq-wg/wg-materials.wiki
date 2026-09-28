@@ -29,6 +29,8 @@ Please add your information no later than 26 September.
 27. Tim Evens (Cisco) Mon - Fri
 28. Kevin McCaw (Oracle) Mon, Tue, Wed, Thu
 
+-- This is closed. Please email the chairs if you want to be added.
+
 ## Logistics
 
 The location is at 801 5th Ave, Seattle. This is right in the downtown core and there are essentially infinite hotel options within easy walking distance.
