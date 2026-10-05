@@ -27,11 +27,11 @@ Please add your information no later than 26 September.
 25. Tim Evens (Cisco) Mon - Fri
 26. Kevin McCaw (Oracle) Mon, Tue, Wed, Thu
 27. Rohit Musti (read.ai) Mon, Tue
+28. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
 
 ~~ Need a valid email address to gain admission to F5
 
-28. Yi Shen (Meta) Mon Tue Wed Thu
-29. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
+29. Yi Shen (Meta) Mon Tue Wed Thu
 
 ## Logistics
 
