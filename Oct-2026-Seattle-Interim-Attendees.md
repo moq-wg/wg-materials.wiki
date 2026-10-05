@@ -22,16 +22,16 @@ Please add your information no later than 26 September.
 20. Jordi Cenzano (Meta) Mon? Tue Wed Thu
 21. Sandarsh Srivastava (Meta) Mon Tues
 22. Jed Hoffmann (Oracle) Mon, Tue, Wed, Thu
-23. Giovanni Marzot (Oracle) Mon, Tue, Wed, Thu
-24. Tim Evens (Cisco) Mon - Fri
-25. Kevin McCaw (Oracle) Mon, Tue, Wed, Thu
-26. Rohit Musti (read.ai) Mon, Tue
+23. Leonid Alexeyev (AT&T) Mon?, Wed, Thu
+24. Giovanni Marzot (Oracle) Mon, Tue, Wed, Thu
+25. Tim Evens (Cisco) Mon - Fri
+26. Kevin McCaw (Oracle) Mon, Tue, Wed, Thu
+27. Rohit Musti (read.ai) Mon, Tue
 
 ~~ Need a valid email address to gain admission to F5
 
-27. Yi Shen (Meta) Mon Tue Wed Thu
-28. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
-29. Leonid Alexeyev (AT&T) Mon?, Wed, Thu
+28. Yi Shen (Meta) Mon Tue Wed Thu
+29. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
 
 ## Logistics
 
@@ -42,6 +42,8 @@ Meetings will be on the 48th floor, but you can check in at reception in the lob
 You MUST create a free account at datatracker.ietf.org to participate in the Wednesday or Thursday portions of the meeting.
 
 Lunch will be provided Wednesday and Thursday.
+
+We are a bit over ideal capacity for the room. If you do not intend to actively participate, please consider seating yourself along the room perimeter.
 
 Transportation: Link Light Rail runs from the airport to Pioneer Square Station (3 blocks from the building) for $3 and takes 35 minutes. You can tap the card reader with a payment card directly, or buy a ticket from the machine at the station.
 
