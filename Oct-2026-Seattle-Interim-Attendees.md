@@ -28,10 +28,9 @@ Please add your information no later than 26 September.
 26. Kevin McCaw (Oracle) Mon, Tue, Wed, Thu
 27. Rohit Musti (read.ai) Mon, Tue
 28. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
-
-~~ Need a valid email address to gain admission to F5
-
 29. Yi Shen (Meta) Mon Tue Wed Thu
+
+~~ Registration is closed. Please contact the chairs if you wish to attend.
 
 ## Logistics
 
