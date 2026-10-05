@@ -20,21 +20,28 @@ Please add your information no later than 26 September.
 18. Manu Gupta (Oracle) Mon, Tue, Wed, Thu
 19. Ian Swett (Google) Tue, Wed, Thu
 20. Jordi Cenzano (Meta) Mon? Tue Wed Thu
-21. Yi Shen (Meta) Mon Tue Wed Thu
-22. Sandarsh Srivastava (Meta) Mon Tues
-23. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
-24. Jed Hoffmann (Oracle) Mon, Tue, Wed, Thu
-25. Giovanni Marzot (Oracle) Mon, Tue, Wed, Thu
-26. Leonid Alexeyev (AT&T) Mon?, Wed, Thu
-27. Tim Evens (Cisco) Mon - Fri
-28. Kevin McCaw (Oracle) Mon, Tue, Wed, Thu
-29. Rohit Musti (read.ai) Mon, Tue
+21. Sandarsh Srivastava (Meta) Mon Tues
+22. Jed Hoffmann (Oracle) Mon, Tue, Wed, Thu
+23. Giovanni Marzot (Oracle) Mon, Tue, Wed, Thu
+24. Tim Evens (Cisco) Mon - Fri
+25. Kevin McCaw (Oracle) Mon, Tue, Wed, Thu
+26. Rohit Musti (read.ai) Mon, Tue
+
+~~ Need a valid email address to gain admission to F5
+
+27. Yi Shen (Meta) Mon Tue Wed Thu
+28. Gaurab Upadhyaya (Oracle) Mon, Tue, Wed, Thu
+29. Leonid Alexeyev (AT&T) Mon?, Wed, Thu
 
 ## Logistics
 
 The location is at 801 5th Ave, Seattle. This is right in the downtown core and there are essentially infinite hotel options within easy walking distance.
 
-Meetings will be on the 48th floor, but you can check in at reception in the lobby. Details TBD.
+Meetings will be on the 48th floor, but you can check in at reception in the lobby. The 48th floor is outside the security perimeter, so the front desk can direct you to the elevator.
+
+You MUST create a free account at datatracker.ietf.org to participate in the Wednesday or Thursday portions of the meeting.
+
+Lunch will be provided Wednesday and Thursday.
 
 Transportation: Link Light Rail runs from the airport to Pioneer Square Station (3 blocks from the building) for $3 and takes 35 minutes. You can tap the card reader with a payment card directly, or buy a ticket from the machine at the station.
 
