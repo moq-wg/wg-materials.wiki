@@ -36,7 +36,7 @@ Please add your information no later than 26 September.
 
 The location is at 801 5th Ave, Seattle. This is right in the downtown core and there are essentially infinite hotel options within easy walking distance.
 
-Meetings will be on the 48th floor, but you can check in at reception in the lobby. The 48th floor is outside the security perimeter, so the front desk can direct you to the elevator.
+Meetings will be on the 48th floor, but you can check in at reception in the lobby. The 48th floor is outside the security perimeter, so the front desk can direct you to the elevator. We are meeting in the joined "Orion" and "Sagitta" rooms.
 
 You MUST create a free account at datatracker.ietf.org to participate in the Wednesday or Thursday portions of the meeting.
 
